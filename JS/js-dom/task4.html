@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .btn {
+            height: 60px;
+            width: 80px;
+            background-color: aqua;
+            border-radius: 8px;
+            font-size: 16px
+        }
+
+        .p {
+            border-radius: 10px;
+
+        }
+    </style>
+</head>
+
+<body>
+    <h1 id="title">
+        Hello JavaScript
+    </h1>
+
+    <button onclick=" changeColor()" class="btn">
+        Change color
+    </button>
+    <h2 id="title2">Java</h2>
+    <button onclick=" changeText()" class="btn">
+        Change text
+    </button>
+    <p class="p"> JS</p>
+    <p class="p"> JS</p>
+    <p class="p"> JS</p>
+    <button onclick=" changePcolor()" class="btn">Click👈👆</button>
+   
+    
+    <script>
+        function changeColor() {
+            var text = document.getElementById('title');
+            text.style.color = 'red'
+
+
+
+        }
+        function changeText() {
+            var text1 = document.getElementById('title2');
+            text1.innerHTML = 'fghjghj'
+
+
+
+        }
+
+
+        function changePcolor() {
+            var colors = ["red", "blue", "yellow", "orange", "green", "purpule", "purpule", "pink", "grey", "broun"]
+            var p = document.getElementsByClassName('p')
+            for (var i = 0; i < p.length; i++) {
+            //    p[i].style.color="red", "blue", "yellow", "orange", "green", "purpule", "purpule", "pink", "grey", "broun"
+                 p[i].style.color = colors[Math.floor(Math.random() * 10)]
+            }}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+           
+
+
+
+
+
+
+
+
+
+
+
+    </script>
+</body>
+
+</html>

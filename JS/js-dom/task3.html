@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .box {
+            width: 80px;
+            height: 80px;
+            background-color: yellow;
+            border-radius: 50px
+        }
+
+        .body {
+            background-color: black
+        }
+    </style>
+</head>
+
+<body class="body">
+   
+    <p id="JS">- Какой ваш любимый вид спорта?
+        - Бокс! Он мне хороший доход приносит!
+        - А вы боксёр?
+        - Вовсе нет.
+        - Я стоматолог!🤣🤣
+        
+    </p>
+    <p id="JS1">Pesun piti sires,pesun piti pahes
+        Pesun piti xpaes u poxer lapes
+    </p>
+    <p id='JS2'>
+        havu du vudu
+    </p>
+    
+    <script>
+        var span = document.getElementsByTagName('span')
+        console.log(span)
+        for (var i = 0; i < span.length; i++) {
+            span[i].style.height = '10px'
+            span[i].style.width = '10px'
+        }
+        var text = document.getElementById('JS');
+        text.innerHTML = 'Hello Java'
+        text.style.color = "blue"
+        text.style.fontSize = '50px'
+        text.style.width = '20px'
+        var text = document.getElementById('JS1');
+        text.innerHTML = 'Bay Java'
+        text.style.color = "green"
+        text.style.fontSize = '50px'
+        text.style.width = '20px'
+        var text = document.getElementById('JS2');
+        text.innerHTML = ' Java'
+        text.style.color = "red"
+        text.style.fontSize = '50px'
+        text.style.width = '20px'
+        var but = document.getElementById('but');
+        text.innerHTML = ' Java'
+        text.style.color = "red"
+        text.style.fontSize = '50px'
+        text.style.width = '20px'
+        var colors = ["red", "blue", "yellow", "orange", "green", "purpule", "purpule", "pink", "grey", "broun"]
+        var divs = document.getElementsByClassName('box')
+        console.log(divs)
+        for (var i = 0; i < divs.length; i++) {
+            console.log(divs[i])
+            divs[i].style.backgroundColor = colors[Math.floor(Math.random() * 10)]
+            divs[i].style.width = '80px';
+            divs[i].style.height = '80px';
+            divs[i].style.margin = '10px';
+            divs[i].style.display = 'inline-block'
+        }
+
+    </script>
+
+</body>
+
+</html>

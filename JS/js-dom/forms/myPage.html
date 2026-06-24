@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        h1 {
+
+
+            font-size: 100px;
+            font-weight: bold;
+            color: rgb(0, 255, 51);
+
+        }
+
+        body {
+            background-color: black;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            flex-direction: column;
+
+        }
+
+        button {
+            background-color: #ffffff;
+
+
+        }
+    </style>
+</head>
+
+<body>
+
+
+
+
+
+    <h1 id="h1">Բարի գալուստ իմ էջ!</h1>
+    <button id="btn">Փակել</button>
+
+
+
+
+
+
+    <script>
+        var h1 = document.getElementById("h1");
+        var btn = document.getElementById("btn");
+        btn.addEventListener("click", function () {
+            h1.style.display = "none";
+             btn.innerText = "Բացել";
+            btn.addEventListener("click", function () {
+                h1.style.display = "block";
+                btn.innerText = "Փակել";
+            });
+        });
+
+
+
+
+
+
+
+
+
+    </script>
+</body>
+
+</html>

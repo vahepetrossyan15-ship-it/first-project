@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        div {
+            display: flex;
+            flex-direction: column;
+            width: 260px;
+            height: 360px;
+            border: 1px solid rgb(0, 0, 0);
+            border-radius: 5px;
+            padding: 10px;
+            margin: 10px;
+            background-color: rgb(243, 243, 243);
+        }
+
+        .div1 {
+            display: flex;
+            flex-direction: row;
+            width: 260px;
+            height: 360px;
+            border: 1px solid rgb(0, 0, 0);
+            border-radius: 5px;
+            padding: 10px;
+            margin: 10px;
+            background-color: rgb(243, 243, 243);
+        }
+
+
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background-color: aqua;
+        }
+
+        .input {
+            border-radius: 5px;
+            padding: 10px;
+            margin: 10px;
+            height: 50px;
+            width: 200px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+
+        }
+
+        .btn {
+            border-radius: 5px;
+            padding: 10px;
+            margin: 10px;
+            height: 50px;
+            width: 225px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+
+        }
+    </style>
+</head>
+
+<body id="body">
+    <!-- <input type="text" id="text" placeholder="Login"> -->
+    <!-- <input disabled type="radio">
+<input type="date">
+<input type="color">
+<input type="email">
+<input type="file">
+<input type="hidden">
+<input type="reset">
+<input type="email">
+<input type="url">
+<input type="tel">
+<input type="search">
+<input type="number">
+<input type="range">
+<input type="time">
+<input type="week">
+<input type="month">
+<input type="datetime-local">
+<input type="image">
+<input type="submit">
+<input type="search">
+<input type="button">
+<input type="placeholder=password">
+.
+<input type="checkbox"> 
+<input type="">-->
+    <!-- <button id="btn" >Click</button> -->
+    <!-- <input type="text" id="text" placeholder="Login"> -->
+    <div id="div" class="div">
+        <input id="input1" type="text" placeholder="Name" class="input">
+        <input id="input2" type="text" placeholder="Surname" class="input">
+        <input id="input3" type="number" placeholder="Age" class="input">
+        <input id="input4" type="number" placeholder="telephone" class="input">
+        <button id="btn" class="btn" >Ok</button>
+    </div>
+   
+
+
+
+    <div class="div1" id="p1">
+
+    </div>
+
+
+
+
+
+
+
+
+
+
+    <script>
+        var p1 = document.getElementById("p1");
+        var btn = document.getElementById("btn");
+        btn.addEventListener("click", function () {
+            p1.textContent = "Name: " + input1.value + " Surname: " + input2.value + " Age: " + input3.value + " Telephone: " + input4.value;
+        });
+
+
+        var input1 = document.getElementById("input1");
+        var input2 = document.getElementById("input2");
+        var input3 = document.getElementById("input3");
+        var input4 = document.getElementById("input4");
+
+
+
+
+
+
+
+
+        btn.addEventListener("click", function () {
+            btn.style.display = "block";
+            input1.style.name = input1.value;
+            input2.style.Surname = input2.value;
+            input3.style.age = input3.value;
+            input4.style.tel = input4.value;
+
+
+        })
+
+
+      
+        btn.addEventListener("click", function () {
+            if(input1.value === "" || input2.value === "" || input3.value === "" || input4.value === "") {
+                alert("Lracnel bac toxvac dashter");
+            } else {
+            //   result.innerHTML = "Name: " + input1.value + " Surname: " + input2.value + " Age: " + input3.value + " Telephone: " + input4.value;
+                window.location.href = "myPage.html";
+
+                // alert("Shnorakalutyun!!!");
+            }});
+
+
+
+
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: sans-serif;
+        }
+
+        .body {
+            background-color: rgba(255, 0, 0, 0.55);
+            display: flex;
+            padding: 20px;
+
+        }
+
+        button {
+            margin: 20px;
+            height: 30px;
+            width: 100px;
+            border-radius: 5px;
+            background-color: #ff2a2a;
+            font-size: 14px;
+            color: #000000;
+            margin-top: 20px;
+
+        }
+
+
+
+
+
+
+        .info-content {
+            height: auto;
+            width: 650px;
+            height: 400px;
+            margin-left: 200px;
+            position: absolute;
+            top: 0;
+            left: 0;
+
+        }
+
+        h1 {
+            font-size: 30px;
+            color: #ff002f;
+            text-align: center;
+
+        }
+
+        .info {
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 0 12px rgba(1, 1, 1, 1.5);
+            font-size: 14px;
+            margin-top: 10px;
+
+        }
+
+        .menu-content {
+            border: 2px solid black;
+            border-radius: 15px;
+            width: 140px;
+            display: none;
+        }
+
+        .menu li:hover {
+            color: rgb(48, 255, 76);
+            cursor: pointer;
+        }
+
+        .img {
+            width: 300px;
+            filter: blur(50px);
+            transition: 1s;
+        }
+    </style>
+</head>
+
+<body class="body" id="body">
+    <div>
+        <button id="btn">Menu</button>
+    </div>
+
+    <div class="menu-content" id="menu">
+        <div class="logo"> Fruit info</div>
+
+        <ul class="menu">
+            <li><a href="https://en.wikipedia.org/wiki/Avocado">Avocado</a></li>
+            <li><a href="https://en.wikipedia.org/wiki/Apple">Apple</a></li>
+            <li><a href="https://en.wikipedia.org/wiki/Carambola">Carambola</a></li>
+            <li><a href="https://en.wikipedia.org/wiki/Strawberry">Strawberry</a></li>
+            <li><a href="https://en.wikipedia.org/wiki/Raspberry">Raspberry</a></li>
+        </ul>
+    </div>
+
+
+    <div class="info-content">
+        <h1>Nur</h1>
+        <div class="info">
+            <p>Նուռը հարուստ է վիտամիններով և սննդարար նյութերով, հզոր հակաօքսիդանտ է: Steptohealth.ru-ի
+                հաղորդմամբ՝ այն
+                օգտագործվում է մի խումբ խնդիրների դեպքում, այդ թվում՝ սիրտ-անոթային համակարգի հիվանդությունների
+                դեպքում: Այս
+                միրգն օգնում է լավացնել արյան հոսքը դեպի սիրտ, կանխարգելել ճարպի կուտակումն անոթներում:</p>
+            <div id="div"> </div>
+        </div>
+    </div>
+    <!-- <img src = "img/1.jpg" class="img" id="img"> -->
+    <script>
+        var btn = document.getElementById("btn");
+        var menu = document.getElementById("menu");
+        var img = document.createElement("img");
+        var div = document.getElementById("div");
+        var body = document.getElementById("body");
+        img.src = "img/1.jpg";
+        img.style.width = '446px';
+        img.style.height = '283px';
+        img.style.borderRadius = '10px';
+        img.style.filter = "blur(70px)";
+        img.style.transition = "1s";
+        img.addEventListener("mouseover", function () {
+            img.style.filter = "blur(0px)";
+        })
+        div.appendChild(img);
+
+        var scroll = document.getElementById('box')
+        counter = 0
+        document.addEventListener('scroll', function () {
+            body.style.backgroundColor = "blue"
+
+            ++counter
+            console.log('scroll' + counter);
+
+        })
+
+        var div = document.getElementById("div");
+        btn.addEventListener("click", function () {
+            if (menu.style.display == "block") {
+                menu.style.display = "none";
+            } else {
+                menu.style.display = "block";
+            }
+        })
+        
+        //         img.onload = function () {
+        //             img.style.filter="blur(50px)";
+        //         };
+        // 
+
+
+
+
+
+
+
+    </script>
+
+
+</body>
+
+</html>

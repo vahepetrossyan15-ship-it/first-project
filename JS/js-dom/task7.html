@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: sans-serif;
+        }
+
+        .body {
+            background-color: aqua;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            padding: 20px;
+            /* background-image: url("img/img6.jpg"); */
+
+        }
+
+        .content {
+            border: 2px solid black;
+            border-radius: 5px;
+            height: 523px;
+            width: 350px;
+            background-color: #00ff91;
+            box-shadow: 0 0 12px rgba(1, 1, 1, 1.5);
+        }
+
+        img {
+            display: block;
+            width: 198px;
+            height: 157px;
+            margin: 20px auto;
+        }
+
+        .btn {
+            display: block;
+            width: 100px;
+            height: 30px;
+            margin: 20px auto;
+            background-color: #ffffff;
+            border: 2px solid black;
+            border-radius: 5px;
+        }
+
+        .p {
+            color: rgb(255, 48, 48);
+            font-size: 14px;
+            font-weight: bold;
+            padding: 10px;
+
+        }
+
+        .bt {
+            display: block;
+            width: 100px;
+            height: 30px;
+            margin: 20px auto;
+            background-color: #00ff91;
+            border: 2px solid black;
+            border-radius: 5px;
+            position: absolute;  
+            top: 0;
+            left: 0;
+            box-shadow: 0 0 12px rgba(1, 1, 1, 1.5);
+        }
+
+        .h3 {
+
+            text-align: center;
+            color: rgb(255, 48, 48);
+        }
+
+       .info {
+            padding: 15px;
+            background-color: #00ff91;
+            border-radius: 5px;
+            margin-top: 20px;
+            width: 150px;
+
+            
+        } 
+
+    </style>
+</head>
+
+<body class="body">
+    <div class="content" id="box">
+        <button id="1" class="btn">Open/Close</button>
+        <h3 class="h3">Nur</h3>
+        <p class="p">Նուռը հարուստ է վիտամիններով և սննդարար նյութերով, հզոր հակաօքսիդանտ է: Steptohealth.ru-ի
+            հաղորդմամբ՝ այն
+            օգտագործվում է մի խումբ խնդիրների դեպքում, այդ թվում՝ սիրտ-անոթային համակարգի հիվանդությունների դեպքում: Այս
+            միրգն օգնում է լավացնել արյան հոսքը դեպի սիրտ, կանխարգելել ճարպի կուտակումն անոթներում:</p>
+    </div>
+    <div >
+        <button class="bt">Menu</button>
+    </div>
+    <div class="info">
+Lracnel bac toxvac dashter
+Shnorakalutyun!
+
+    </div>
+    <script>
+        var img = document.createElement("img");
+        var div = document.getElementById("box");
+        document.addEventListener("click", function () {
+            console.log(img.style.display);
+            if (img.style.display === "none") {
+                img.style.display = "block";
+            } else {
+              
+                
+                img.style.display = "none";
+            }
+        })
+
+        var scroll = document.getElementById('box')
+        counter = 0
+        document.addEventListener('scroll', function () {
+            ++counter
+            console.log('scroll' + counter);
+
+        })
+
+        img.src = "img/1.jpg";
+        img.style.width = '346px';
+        img.style.display = 'block';
+        img.style.height = '243px';
+        img.style.objectFit = 'cover';
+        img.style.imageRendering = 'crisp-edges';
+        img.style.imageRendering = '-webkit-optimize-contrast';
+        div.appendChild(img);
+
+
+    </script>
+</body>
+
+</html>

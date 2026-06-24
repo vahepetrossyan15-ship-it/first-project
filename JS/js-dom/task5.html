@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .add {
+            font-size: 50px;
+            border-radius: 10px;
+            width: 70px;
+            height: 70px;
+            background-color: aqua;
+        }
+    </style>
+</head>
+
+<body>
+    <h1 id="num">0</h1>
+    <button addEventListener="number" id="number" class="add">+</button>
+    <button addEventListener="number" id="number" class="add">-</button>
+    <button addEventListener="number" id="number" class="add">CL</button>
+
+
+    <script>
+        var number = document.getElementById('number');
+        var buttons = document.querySelectorAll('add');
+        count = 0;
+        button.addEventListener('click', plus);
+
+        var newdiv = document.createElement('div');
+        function add() {
+            newdiv.className = 'new'
+            newdiv.style.height = '120px'
+            newdiv.style.width = '120px'
+            newdiv.style.backgroundColor = 'aqua'
+            document.body.appendChild(newdiv)
+        }
+        var number = document.getElementById('num');
+        count = 0;
+        function plus() {
+            count += 50;
+            number.innerHTML = count;
+        }
+        var number = document.getElementById('num');
+        count = 0;
+        function minus() {
+            count -= 50;
+            number.innerHTML = count;
+        }
+        function reset() {
+            count = 0;
+            number.innerHTML = count;
+        }
+    </script>
+</body>
+
+</html>

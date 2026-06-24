@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .add {
+            width: 150px;
+            height: 100px;
+            background-color: #01ffe1;
+            font-size: 16px;
+            color: rgb(76, 0, 255);
+            border: 2px solid #000000;
+            border-radius: 5px;
+            text-align: center;
+            margin: 360px;
+            justify-content: center;
+            box-shadow: 0 14px 12px rgba(0, 0, 0, 0.2);
+
+
+        }
+    </style>
+</head>
+
+<body>
+
+    <button class="add" id="1" class="btn">Click👈👆</button>
+    <button class="add" id="2" class="btn">Click👈👆</button>
+    <button class="add" id="3" class="btn">Click👈👆</button>
+    <button class="add" id="4" class="btn">Click👈👆</button>
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <script>
+
+        function red() {
+            document.body.style.backgroundColor = "red";
+        }
+        function blue() {
+            document.body.style.backgroundColor = "blue";
+        }
+        function green() {
+            document.body.style.backgroundColor = "green";
+        }
+        function orange() {
+            document.body.style.backgroundColor = "orange";
+        }
+
+
+        var button1 = document.getElementById('1');
+        button1.addEventListener('click', red);
+
+        var button2 = document.getElementById('2');
+        button2.addEventListener('click', blue);
+
+        var button3 = document.getElementById('3');
+        button3.addEventListener('click', green);
+
+        var button4 = document.getElementById('4');
+        button4.addEventListener('click', orange);
+
+
+        var colors = ["red", "blue", "yellow", "orange", "green", "purpule", "purpule", "pink", "grey", "broun"]
+        var divs = document.getElementsByClassName('btn')
+        console.log(divs)
+        for (var i = 0; i < divs.length; i++) {
+            console.log(divs[i])
+            divs[i].style.backgroundColor = colors[Math.floor(Math.random() * 10)]
+            divs[i].style.width = '80px';
+            divs[i].style.height = '80px';
+            divs[i].style.margin = '10px';
+            divs[i].style.display = 'inline-block'
+        }
+
+
+    </script>
+
+</body>
+
+</html>
